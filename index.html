@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tecnologia Moderna — Testes de Aptidão</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Tecnologia Moderna</h1>
+      <nav>
+        <button class="nav-btn" data-target="home">Início</button>
+        <button class="nav-btn" data-target="about">Sobre</button>
+        <button class="nav-btn" data-target="quizzes">Testes</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="page active">
+      <h2>Bem-vindo</h2>
+      <p>Explore a tecnologia moderna e faça testes rápidos de aptidão em <strong>Programação</strong>, <strong>Eletrónica</strong> e <strong>Tecnologia Geral</strong>.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Programação</h3>
+          <p>Teste seus conhecimentos em lógica e linguagens.</p>
+          <button class="start-quiz" data-quiz="programming">Fazer teste</button>
+        </article>
+        <article class="card">
+          <h3>Eletrónica</h3>
+          <p>Questões sobre circuitos, componentes e princípios.</p>
+          <button class="start-quiz" data-quiz="electronics">Fazer teste</button>
+        </article>
+        <article class="card">
+          <h3>Tecnologia Geral</h3>
+          <p>Perguntas sobre tendências, redes e infraestruturas.</p>
+          <button class="start-quiz" data-quiz="general">Fazer teste</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="page">
+      <h2>Sobre este site</h2>
+      <p>Um recurso educativo que apresenta breves explicações sobre tecnologia moderna e um conjunto de testes para medir aptidão. Feito com HTML, CSS e JavaScript puro — fácil de adaptar.</p>
+    </section>
+
+    <section id="quizzes" class="page">
+      <h2>Testes de Aptidão</h2>
+      <div id="quiz-area">
+        <div id="quiz-intro">
+          <p>Escolha um teste para começar (mínimo 5 questões por área).</p>
+          <div class="quiz-list">
+            <button class="start-quiz" data-quiz="programming">Programação</button>
+            <button class="start-quiz" data-quiz="electronics">Eletrónica</button>
+            <button class="start-quiz" data-quiz="general">Tecnologia Geral</button>
+          </div>
+        </div>
+
+        <div id="quiz-container" class="hidden">
+          <div id="quiz-header">
+            <h3 id="quiz-title"></h3>
+            <div id="quiz-progress">Questão <span id="current">1</span> / <span id="total">5</span></div>
+          </div>
+
+          <div id="question-box"></div>
+
+          <div id="quiz-actions">
+            <button id="prev-btn">Anterior</button>
+            <button id="next-btn">Próxima</button>
+            <button id="submit-btn" class="hidden">Submeter</button>
+          </div>
+        </div>
+
+        <div id="result-box" class="hidden">
+          <h3>Resultado</h3>
+          <p id="score-text"></p>
+          <div id="feedback"></div>
+          <button id="retry-btn">Refazer teste</button>
+          <button id="back-btn">Voltar aos testes</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Tecnologia Moderna — Feito para aprender</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
